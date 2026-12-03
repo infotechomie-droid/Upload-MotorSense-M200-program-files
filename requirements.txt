@@ -1,0 +1,5 @@
+RPi.GPIO
+spidev
+pyserial
+requests
+smbus2
